@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment 3: Verification of Mesh Analysis</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f7f9fb; color: #222;}
+    header {background-color: #1b3a57; color: white; padding: 20px; text-align: center;}
+    nav {background-color: #264b73; display: flex; justify-content: center; flex-wrap: wrap;}
+    nav a {color: white; padding: 12px 18px; text-decoration: none; font-weight: 500;}
+    nav a:hover {background-color: #1b3a57;}
+    section {padding: 30px 15%; background-color: white; margin: 20px auto; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1);}
+    h2 {color: #1b3a57; border-bottom: 2px solid #1b3a57; padding-bottom: 8px;}
+    table {width: 100%; border-collapse: collapse; margin-top: 10px;}
+    th, td {border: 1px solid #ccc; padding: 8px; text-align: center;}
+    th {background-color: #e8eef5;}
+    img {max-width: 100%; display: block; margin: 0 auto;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Experiment 3: Verification of Mesh Analysis</h1>
+  </header>
+  <nav>
+    <a href="#aim">Aim</a>
+    <a href="#apparatus">Apparatus</a>
+    <a href="#theory">Theory</a>
+    <a href="#circuit">Circuit Diagram</a>
+    <a href="#procedure">Procedure</a>
+    <a href="#observations">Observations</a>
+    <a href="#precautions">Precautions</a>
+    <a href="#result">Result</a>
+  </nav>
+
+  <section id="aim">
+    <h2>Aim</h2>
+    <p>To verify mesh analysis for a given electrical network.</p>
+  </section>
+
+  <section id="apparatus">
+    <h2>Apparatus</h2>
+    <table>
+      <tr><th>S. No</th><th>Apparatus Name</th><th>Quantity</th></tr>
+      <tr><td>1</td><td>AC/DC Power Supply</td><td>1</td></tr>
+      <tr><td>2</td><td>Ammeter</td><td>2</td></tr>
+      <tr><td>3</td><td>Voltmeter</td><td>2</td></tr>
+      <tr><td>4</td><td>Resistors</td><td>3</td></tr>
+      <tr><td>5</td><td>Bread Board</td><td>1</td></tr>
+      <tr><td>6</td><td>Connecting Wires</td><td>As required</td></tr>
+    </table>
+  </section>
+
+  <section id="theory">
+    <h2>Theory</h2>
+    <p>Mesh is defined as a loop which does not contain any other loops within it. It is a basic and important
+    technique to find solutions in a network. If a network has a large number of voltage sources, it is useful
+    to use mesh analysis.</p>
+    <p>Steps to apply mesh analysis:</p>
+    <ul>
+      <li>Identify the number of meshes in the circuit.</li>
+      <li>Select mesh currents.</li>
+      <li>Write the mesh equation using Kirchhoff’s Voltage Law (KVL).</li>
+      <li>Solve the equations to find the mesh currents.</li>
+    </ul>
+  </section>
+
+  <section id="circuit">
+    <h2>Circuit Diagram</h2>
+    <img src="mesh_circuit.png" alt="Mesh Analysis Circuit Diagram">
+  </section>
+
+  <section id="procedure">
+    <h2>Procedure</h2>
+    <ol>
+      <li>The given circuit is solved for mesh currents I₁ and I₂ using mesh analysis.</li>
+      <li>Connections are made as per the circuit diagram.</li>
+      <li>Mesh currents are measured and compared with theoretical values.</li>
+    </ol>
+  </section>
+
+  <section id="observations">
+    <h2>Observations</h2>
+    <table>
+      <tr>
+        <th>Input Voltage</th>
+        <th colspan="2">Mesh Current I₁ (mA)</th>
+        <th colspan="2">Mesh Current I₂ (mA)</th>
+        <th colspan="2">I₃ = I₁ − I₂ (mA)</th>
+      </tr>
+      <tr>
+        <th></th><th>Theoretical</th><th>Practical</th><th>Theoretical</th><th>Practical</th><th>Theoretical</th><th>Practical</th>
+      </tr>
+      <tr>
+        <td>5V</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+      <tr>
+        <td>10V</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+    </table>
+  </section>
+
+  <section id="precautions">
+    <h2>Precautions</h2>
+    <ul>
+      <li>Check for proper connections before switching ON the supply.</li>
+      <li>Ensure proper color coding of resistors.</li>
+      <li>Terminals of the resistances should be properly connected.</li>
+    </ul>
+  </section>
+
+  <section id="result">
+    <h2>Result</h2>
+    <p>Mesh analysis for the given circuit is verified successfully.</p>
+  </section>
+</body>
+</html>
